@@ -19,11 +19,13 @@ const ELEMENTS = [
   ["Py", "Python", "lang", "My main language for ML, data analysis and backend scripts."],
   ["C++", "C++", "lang", "DSA practice and the SFML pathfinding visualizer."],
   ["Js", "JavaScript", "lang", "Interactive web apps and portals deployed on Vercel."],
+  ["Kt", "Kotlin", "lang", "LifeOS AI, my Android app built with Jetpack Compose."],
   ["Ht", "HTML5", "front", "Semantic, accessible page structure."],
   ["Cs", "CSS3", "front", "Layouts, animation and responsive design."],
   ["Re", "React", "front", "Frontend of the placement preparation portal."],
   ["Nx", "Next.js", "front", "Full stack React framework behind VoiceMods (voicemods.lol)."],
   ["Dj", "Django REST", "back", "Backend APIs for the placement preparation portal."],
+  ["Fa", "FastAPI", "back", "Python backend behind ApplyPilot AI."],
   ["Ap", "REST APIs", "back", "Connecting frontends to models and data."],
   ["Sb", "Supabase", "back", "Auth & database behind VoiceMods accounts and private history."],
   ["My", "MySQL", "data", "Online shopping DBMS and analytics backend."],
@@ -33,7 +35,7 @@ const ELEMENTS = [
   ["Nl", "NLP", "ml", "Text processing for fake-news detection and AI mock interviews."],
   ["Rg", "RAG", "ml", "PDF question answering with retrieval-augmented generation."],
   ["Ll", "LLMs", "ml", "AI quiz generation and the LifeOS AI assistant (Gemini, with model fallback)."],
-  ["Gt", "Git", "tools", "Version control for every project — 20+ public repos on GitHub."],
+  ["Gt", "Git", "tools", "Version control for every project, 23 public repos on GitHub."],
   ["Aw", "AWS", "tools", "AWS Academy Graduate — Cloud Foundations."],
   ["An", "Android", "tools", "LifeOS AI super-app, Toolkit Pro and the Indian Traffic Rush game."],
   ["Un", "Unity", "tools", "Unity 6 + URP — built Indian Traffic Rush, a 3D Android racing game."],
@@ -42,6 +44,7 @@ const ELEMENTS = [
 // Logos shown in the skill detail panel (devicon names). Others use an emoji.
 const ICON_CDN = "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/";
 const LOGOS = {
+  Kt: "kotlin/kotlin-original", Fa: "fastapi/fastapi-original",
   Py: "python/python-original", "C++": "cplusplus/cplusplus-original", Js: "javascript/javascript-original",
   Ts: "typescript/typescript-original", Sq: "azuresqldatabase/azuresqldatabase-original",
   Ht: "html5/html5-original", Cs: "css3/css3-original", Re: "react/react-original", St: "streamlit/streamlit-original",
@@ -58,9 +61,38 @@ const EMOJI = { Al: "🧩", Ap: "🔌", Xg: "🌲", Nl: "💬", Rg: "📚", Ll: 
 
 const PROJECTS = [
   {
+    name: "VoiceMods",
+    tags: "Product · AI Voice · SaaS · Founder",
+    desc: "A Hindi voiceover tool I founded and launched. Paste a script, try Indian voices and download natural speech for videos, lessons and stories.",
+    feats: ["Hindi text-to-speech", "Preview voices first", "WAV, MP3 & OGG export", "Accounts & private history"],
+    stack: ["Next.js", "Supabase", "Gnani AI", "Dodo Payments"],
+    live: "https://voicemods.lol/",
+    post: "https://www.linkedin.com/feed/update/urn:li:activity:7528165880338206720/",
+    logo: "assets/logos/voicemods.svg", glow: "23, 132, 145",
+    shots: ["assets/games/voicemods-home.jpg?v=2", "assets/games/voicemods-voices.jpg?v=2", "assets/games/voicemods-pricing.jpg?v=2"],
+    frame: "browser", ratio: "16 / 10",
+    badge: ["LIVE", "TTS"],
+    viz: "bars",
+  },
+  {
+    name: "ApplyPilot AI",
+    tags: "AI · Automation · Full stack",
+    desc: "A job application assistant I built for my own search. It pulls jobs from 10+ sources, scores each one against my resume and tailors the resume per job. It never submits or emails anything without my approval.",
+    feats: ["10+ job sources", "Resume match scoring", "Tailored resume per job", "Approval before every send"],
+    stack: ["Next.js", "FastAPI", "PostgreSQL", "Playwright"],
+    post: LI + "7532444370537701377/",
+    soon: "Source code is private",
+    glow: "129, 140, 248",
+    // Frames from the ApplyPilot launch video (1:1)
+    shots: ["assets/games/applypilot-jobs.jpg", "assets/games/applypilot-score.jpg", "assets/games/applypilot-tailor.jpg", "assets/games/applypilot-approval.jpg"],
+    frame: "card", ratio: "1 / 1",
+    badge: ["AI", "JOBS"],
+    viz: "nodes",
+  },
+  {
     name: "FileX",
     tags: "Product · Desktop · Developer",
-    desc: "A desktop file conversion application for macOS and Windows that I built and launched — simple, fast and privacy-focused.",
+    desc: "A desktop file conversion application for macOS and Windows that I built and launched. Simple, fast and private.",
     feats: ["File format conversion", "Batch conversion", "Mac & Windows", "Offline & private"],
     stack: ["Desktop app", "macOS", "Windows"],
     live: "https://filex.lol/",
@@ -73,23 +105,9 @@ const PROJECTS = [
     viz: "bars",
   },
   {
-    name: "VoiceMods",
-    tags: "Product · AI Voice · SaaS",
-    desc: "A Hindi-first AI voiceover studio that I built and launched — paste a script, audition Indian voices and download natural speech for videos, lessons and stories.",
-    feats: ["Hindi text-to-speech", "Preview voices first", "WAV, MP3 & OGG export", "Accounts & private history"],
-    stack: ["Next.js", "Supabase", "Gnani AI", "Dodo Payments"],
-    live: "https://voicemods.lol/",
-    post: "https://www.linkedin.com/feed/update/urn:li:activity:7528165880338206720/",
-    logo: "assets/logos/voicemods.svg", glow: "23, 132, 145",
-    shots: ["assets/games/voicemods-home.jpg", "assets/games/voicemods-pricing.jpg"],
-    frame: "browser", ratio: "16 / 10",
-    badge: ["LIVE", "TTS"],
-    viz: "bars",
-  },
-  {
     name: "Indian Traffic Rush",
     tags: "Game · Unity · Android",
-    desc: "An endless 3D traffic racer on Indian highways that I built in Unity 6 for Android — weave past autos, trucks and buses, grab coins and hit nitro. Every model, sound and music loop is generated in code.",
+    desc: "An endless 3D traffic racer on Indian highways that I built in Unity 6 for Android. Weave past autos, trucks and buses, grab coins and hit nitro. Every model, sound and music loop is generated in code.",
     feats: ["Garage, paints & upgrades", "Daily missions & rewards", "Day & sunset highways", "28 automated tests"],
     stack: ["Unity 6", "C#", "URP", "Android"],
     repo: "indian-traffic-rush",
@@ -103,7 +121,7 @@ const PROJECTS = [
   {
     name: "LifeOS AI",
     tags: "Android · AI · Super-app",
-    desc: "An offline-first Android super-app for tasks, reminders, expenses, notes and documents — with an AI assistant and a hands-free Hindi/English voice mode.",
+    desc: "An offline-first Android super-app for tasks, reminders, expenses, notes and documents, with an AI assistant and a hands-free Hindi/English voice mode.",
     feats: ["Hindi/English voice AI", "Reminders & expenses", "Offline-first + sync", "Secure Gemini backend"],
     stack: ["Kotlin", "Jetpack Compose", "Firebase", "Gemini"],
     repo: "lifeos-ai",
@@ -137,7 +155,7 @@ const PROJECTS = [
     shots: ["assets/games/quiz-question.jpg", "assets/games/quiz-result.jpg"],
     frame: "browser", ratio: "16 / 10",
     tags: "AI · Web · Education",
-    desc: "An AI-powered web app that generates quizzes on any topic in seconds — great for self-study and revision.",
+    desc: "An AI-powered web app that generates quizzes on any topic in seconds, useful for self-study and revision.",
     feats: ["Topic-based generation", "Instant scoring", "Answer explanations", "Clean responsive UI"],
     stack: ["HTML", "CSS", "JavaScript", "Flask", "LLM API"],
     repo: "AI_Quiz_Generator..",
@@ -150,7 +168,7 @@ const PROJECTS = [
     shots: ["assets/games/placement-dashboard.jpg", "assets/games/placement-resume.jpg", "assets/games/placement-interview.jpg"],
     frame: "browser", ratio: "16 / 10",
     tags: "Web · Career · Students",
-    desc: "One platform for placement prep: company-specific aptitude tests, DSA problems, ATS resume analysis and AI mock interviews — combined into a Placement Readiness Index.",
+    desc: "One platform for placement prep: company-specific aptitude tests, DSA problems, ATS resume analysis and AI mock interviews, combined into a Placement Readiness Index.",
     feats: ["Aptitude & DSA practice", "ATS resume analysis", "AI mock interviews", "Readiness Index"],
     stack: ["React", "Django REST", "PostgreSQL", "NLP"],
     repo: "Portal",
@@ -239,7 +257,7 @@ const PROJECTS = [
     shots: ["assets/games/toolkit-calculator.jpg", "assets/games/toolkit-converter.jpg", "assets/games/toolkit-password.jpg"],
     frame: "card", ratio: "588 / 736",
     tags: "Android · Mobile · Utility",
-    desc: "A multi-utility Android app combining calculator, unit converter, flashlight, password generator and stopwatch — fully offline.",
+    desc: "A multi-utility Android app combining calculator, unit converter, flashlight, password generator and stopwatch, fully offline.",
     feats: ["5 tools in 1", "Offline first", "Fast & simple UI", "Lightweight"],
     stack: ["Android", "Java/Kotlin", "XML"],
     repo: "Toolkit-Pro-Smart-Tools-Mobile-App-",
@@ -265,24 +283,25 @@ const LEARNING = [
 
 // Edit these with your real education details
 const TIMELINE = [
-  { year: "2019–23", tt: "Education", title: "BCA — BRABU, Muzaffarpur", desc: "Bachelor of Computer Applications (Computer Software Engineering) at Babasaheb Bhimrao Ambedkar Bihar University: programming, databases, web technologies and application development.", pill: "Grade 71%" },
-  { year: "2025–27", tt: "Education", title: "MCA (AI & ML) — Chandigarh University", desc: "Master of Computer Applications with Artificial Intelligence & Machine Learning and mobile app development (Jul 2025 – Dec 2027). Building full stack AI products alongside coursework.", pill: "AI & ML specialisation" },
+  { year: "2019–23", tt: "Education", title: "BCA, BRABU Muzaffarpur", desc: "Bachelor of Computer Applications (Computer Software Engineering) at Babasaheb Bhimrao Ambedkar Bihar University: programming, databases, web technologies and application development.", pill: "Grade 71%" },
+  { year: "2025–27", tt: "Education", title: "MCA (AI & ML), Chandigarh University", desc: "Master of Computer Applications with Artificial Intelligence & Machine Learning and mobile app development (Jul 2025 – Dec 2027). Building full stack AI products alongside coursework.", pill: "AI & ML specialisation" },
   { year: "2025", tt: "Projects", title: "Started building with ML", desc: "Student Performance Predictor, personalized e-commerce recommendations, Dijkstra shortest path for Varanasi and an online shopping DBMS.", pill: "Python · ML · SQL" },
   { year: "2026", tt: "Founder", title: "Launched FileX, VoiceMods & TypeMind", desc: "Built and shipped three products: VoiceMods, a Hindi AI voiceover studio I founded (voicemods.lol), TypeMind, on-device AI autocomplete for Mac (typemind.lol), and FileX, a Mac & Windows file converter (filex.lol). Also started building FramShot, a screen recording tool. Earned the AWS Academy Cloud Foundations badge.", pill: "Product · Founder · AWS" },
-  { year: "2026", tt: "Game dev", title: "Built Indian Traffic Rush in Unity", desc: "An endless 3D traffic-racing game for Android with a garage, daily missions, rewards and a procedurally generated Indian highway — backed by 28 automated tests.", pill: "Unity 6 · C# · Android" },
+  { year: "2026", tt: "Game dev", title: "Built Indian Traffic Rush in Unity", desc: "An endless 3D traffic-racing game for Android with a garage, daily missions, rewards and a procedurally generated Indian highway, backed by 28 automated tests.", pill: "Unity 6 · C# · Android" },
   { year: "2026", tt: "Android", title: "Built LifeOS AI, an everyday super-app", desc: "Offline-first Kotlin + Jetpack Compose app for tasks, reminders, expenses, notes and documents, with a Hindi/English AI voice assistant on a secure Gemini backend.", pill: "Kotlin · Compose · Firebase · AI" },
-  { year: "2026", tt: "Certifications", title: "13 certifications in AI & cloud", desc: "Oracle OCI AI and Agentic AI Foundations, AWS Academy Cloud & Generative AI Foundations, NLP with Attention Models (DeepLearning.AI), AIML for Geodata Analytics (ISRO) and AI Product Engineering (Euron).", pill: "Oracle · AWS · ISRO · Coursera" },
+  { year: "2026", tt: "Product", title: "Built ApplyPilot AI for my job search", desc: "A job application assistant that pulls jobs from 10+ sources, scores them against my resume and tailors the resume per job. Nothing is submitted or emailed without my approval. Backed by 100+ automated tests.", pill: "Next.js · FastAPI · PostgreSQL" },
+  { year: "2026", tt: "Certifications", title: "9 certifications in AI & cloud", desc: "Oracle OCI AI and Agentic AI Foundations, AWS Academy Cloud & Generative AI Foundations, NLP with Attention Models (DeepLearning.AI), AIML for Geodata Analytics (ISRO) and AI Product Engineering (Euron).", pill: "Oracle · AWS · ISRO · Coursera" },
   { year: "2026", tt: "Projects", title: "AI apps, deep learning & web", desc: "AI Quiz Generator, PDF RAG Q&A, advanced stock prediction, fake-news detection, the Toolkit Pro Android app, a live placement portal and a live React job portal.", pill: "AI · Full stack · Android" },
 ];
 
 const STATS = [
   ["📦", 23, "", "Public GitHub repositories"],
-  ["🚀", 3, "", "Products launched — FileX, VoiceMods & TypeMind"],
-  ["🎓", 13, "", "Certifications — Oracle, AWS, ISRO, Coursera"],
+  ["🚀", 3, "", "Products launched: VoiceMods, TypeMind & FileX"],
+  ["🎓", 9, "", "Certifications from Oracle, AWS, ISRO, Coursera"],
   ["🤝", 3114, "", "LinkedIn connections, 3,700+ followers"],
 ];
 
-// LinkedIn posts — on LinkedIn click "…" on a post → "Copy link to post", paste below.
+// LinkedIn posts: on LinkedIn click "…" on a post → "Copy link to post", paste below.
 // The section stays hidden until at least one post is added.
 // { date: "Oct 2026", title: "Short headline", text: "First line or two of the post", url: "https://www.linkedin.com/posts/...", tag: "Project" }
 const POSTS = [
@@ -291,12 +310,12 @@ const POSTS = [
   { date: "Nov 20, 2026", tag: "Launch", title: "I built TypeMind, AI autocomplete for Mac", text: "It suggests the next few words in Mail, Slack, Notes or your browser, and you press Tab to keep them. The model runs on your Mac and works offline. Free plan: 50 suggested words a day, no card.", url: LI + "7529482394270322689/" },
   { date: "Nov 19, 2026", tag: "Milestone", title: "VoiceMods crossed 91 sign-ups this week", text: "90 of the 91 people joined in the last 7 days, and the biggest day brought 49 sign-ups. People have generated 1,70,325 characters of Hindi audio so far.", url: LI + "7529057086970937344/" },
   { date: "Nov 17, 2026", tag: "Launch", title: "I launched VoiceMods, a Hindi voiceover tool", text: "Paste a script, pick one of 13 Indian voices across 10 languages and download WAV, MP3 or OGG. The free plan gives 10,000 characters with no card. Next.js · Supabase · Gnani AI.", url: LI + "7528165880338206720/" },
-  { date: "Nov 7, 2026", tag: "Launch", title: "I built LifeOS AI, an Android app you can talk to", text: "An offline-first Android super-app for tasks, reminders, expenses, notes and documents, with an AI assistant and a hands-free Hindi/English voice mode. Kotlin · Jetpack Compose · Firebase · Gemini.", url: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7524803680622051328/" },
-  { date: "Oct 29, 2026", tag: "Launch", title: "I built FileX, a file converter for Mac and Windows", text: "A desktop file conversion app for macOS and Windows: format conversion, batch conversion and offline, privacy-focused processing. Built and launched it myself.", url: LI + "7521629144384954368/" },
-  { date: "Oct 28, 2026", tag: "Coming soon", title: "I'm working on FramShot, a screen recording tool", text: "Previewing FramShot, a product I'm building to make screen recording more convenient and engaging. Asking the community which features matter most before launch.", url: LI + "7521224831930126336/" },
+  { date: "Nov 7, 2026", tag: "Launch", title: "I built LifeOS AI, an Android app you can talk to", text: "One app for tasks, reminders, expenses, notes and documents that you can talk to in Hindi, English or Hinglish. It works offline, and it asks before acting. Kotlin · Jetpack Compose · Firebase · Gemini.", url: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7524803680622051328/" },
+  { date: "Oct 29, 2026", tag: "Launch", title: "I built FileX, a file converter for Mac and Windows", text: "Convert one file or a whole batch at once. Everything runs on your computer, so your files stay with you and it works without internet.", url: LI + "7521629144384954368/" },
+  { date: "Oct 28, 2026", tag: "Coming soon", title: "I'm working on FramShot, a screen recording tool", text: "Before building more, I asked people what bothers them about the screen recorders they use now, like editing or file size.", url: LI + "7521224831930126336/" },
   { date: "Sep 6, 2026", tag: "Project", title: "Built a Placement Preparation Portal", text: "One platform for company-specific aptitude tests, DSA practice, ATS resume analysis, AI mock interviews and a Placement Readiness Index. React · Django REST · PostgreSQL · NLP.", url: LI + "7502433886958964736/" },
-  { date: "Aug 18, 2026", tag: "Certification", title: "AWS Academy Graduate — Cloud Foundations", text: "Earned the verified AWS Academy Cloud Foundations training badge from Amazon Web Services Training and Certification.", url: LI + "7495488377937620992/" },
-  { date: "Aug 7, 2026", tag: "Project", title: "Food Express — online food ordering app", text: "A responsive food ordering web app with restaurant & menu browsing, search and category filters, and add-to-cart. Built with HTML5, CSS3, JavaScript and Bootstrap.", url: LI + "7491546422878621696/" },
+  { date: "Aug 18, 2026", tag: "Certification", title: "AWS Academy Graduate: Cloud Foundations", text: "Earned the verified AWS Academy Cloud Foundations training badge from Amazon Web Services Training and Certification.", url: LI + "7495488377937620992/" },
+  { date: "Aug 7, 2026", tag: "Project", title: "Food Express, a food ordering site", text: "A frontend practice project: browse restaurants and menus, search, filter by category and add items to a cart. Most of the work went into the phone layout. HTML · CSS · JavaScript · Bootstrap.", url: LI + "7491546422878621696/" },
   { date: "Feb 3, 2026", tag: "Certification", title: "Creating Change through Social Entrepreneurship", text: "Celebrating a new certification from the United Latino Students Association.", url: LI + "7424486658038960129/" },
 ];
 
@@ -643,7 +662,7 @@ $("#themeToggle").addEventListener("click", () => applyTheme(isDark() ? "light" 
   };
   if (reduceMotion) { done(); return; }
   const bar = $("#loaderBar"), txt = $("#loaderTxt"), log = $("#loaderLog");
-  const LOG = ["mounting /niraj/portfolio", "loading neural modules", "syncing GitHub · 20+ repos", "linking LinkedIn feed", "calibrating neon UI"];
+  const LOG = ["mounting /niraj/portfolio", "loading neural modules", "syncing GitHub · 23 repos", "linking LinkedIn feed", "calibrating neon UI"];
   let shown = 0;
   const t0 = performance.now(), dur = 1500;
   const step = (t) => {
