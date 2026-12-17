@@ -298,7 +298,7 @@ const STATS = [
   ["📦", 23, "", "Public GitHub repositories"],
   ["🚀", 3, "", "Products launched: VoiceMods, TypeMind & FileX"],
   ["🎓", 9, "", "Certifications from Oracle, AWS, ISRO, Coursera"],
-  ["🤝", 3114, "", "LinkedIn connections, 3,700+ followers"],
+  ["🤝", 3755, "", "LinkedIn connections, 3,700+ followers"],
 ];
 
 // LinkedIn posts: on LinkedIn click "…" on a post → "Copy link to post", paste below.
