@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chrome will stop trusting P-256 certificate authorities in March 2027, and Google has not fully said why | Niraj Kushwaha</title>
+  <meta name="description" content="Google says sites whose certificates chain to an ECDSA P-256 CA need new certificates before March 15, 2027, or Chrome will show a full-page warning." />
+  <link rel="canonical" href="https://nirajkushwaha.com/blog/chrome-distrust-p256-ca-keys-march-2027.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Niraj Kushwaha" />
+  <meta property="og:url" content="https://nirajkushwaha.com/blog/chrome-distrust-p256-ca-keys-march-2027.html" />
+  <meta property="og:title" content="Chrome will stop trusting P-256 certificate authorities in March 2027, and Google has not fully said why" />
+  <meta property="og:description" content="Google says sites whose certificates chain to an ECDSA P-256 CA need new certificates before March 15, 2027, or Chrome will show a full-page warning." />
+  <meta property="og:image" content="https://nirajkushwaha.com/assets/og-home-light.jpg" />
+  <meta property="article:published_time" content="2026-12-05" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css?v=33" />
+  <link rel="stylesheet" href="/blog/blog.css?v=1" />
+  <meta name="theme-color" content="#f5f2e8" />
+  <script>
+    (function () {
+      var t = "light";
+      try { t = localStorage.getItem("nk-theme-choice") || "light"; } catch (e) {}
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</head>
+<body>
+  <div class="glow" aria-hidden="true"></div>
+
+  <header class="topbar blog-top">
+    <a href="/" class="brand">
+      <span class="mono-badge">NK</span>
+      <span class="brand-name">Niraj Kushwaha</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="/#about">About</a>
+      <a href="/#work">Work</a>
+      <a href="/blog/" class="active">Blog</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch light / dark theme">
+      <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="currentColor"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
+    </button>
+  </header>
+
+  <main class="blog-wrap">
+    <article class="post">
+      <a class="post-back" href="/blog/">← All posts</a>
+      <p class="post-meta">5 Dec 2026 · 2 min read</p>
+      <h1>Chrome will stop trusting P-256 certificate authorities in March 2027, and Google has not fully said why</h1>
+      <p class="byline">By Niraj Kushwaha</p>
+
+      <div class="post-body">
+        <p>On December 3, 2026, the Chrome Security Team said that from March 15, 2027, Chrome intends to stop trusting certificate authority keys that use ECDSA P-256. If a site's certificate chains up to one of those CAs, Chrome visitors will get a full-page warning instead of the page. Site owners need a replacement certificate from a CA that does not use a P-256 key, and Google says it would ideally be CNSA 1.0 compliant.</p>
+        <p>Google gives one reason in its post: it is speeding up the move to post-quantum cryptography because of increased urgency. It also says it will support Merkle Tree Certificates and is working with CAs to offer them very early next year.</p>
+
+        <h2>What is confirmed and what is not</h2>
+        <p>The date, the warning page and the advice to replace certificates come straight from Google. Google says it has contacted every CA using affected keys, but it has not published a list of them. It also has not given a Chrome version number, said whether the warning can be clicked through, or said whether companies get exceptions.</p>
+        <p>The Hacker News points to a ctlogs.dev count: about 27.5% of the 629.3 million TLS certificates issued in November were signed by 64 CAs with P-256 keys. That is an outside estimate, not a Google number. BleepingComputer says it is unclear whether the move is tied to the undisclosed cryptography finding behind this week's NSA warning, and Google's post does not mention it. Claims that P-256 itself has been broken are so far unverified.</p>
+
+        <h2>Why I am watching this</h2>
+        <p>This is my opinion. Most of my side projects use free certificates set up by my host, so I never looked at which CA signs them. I am going to check the full chain now, including intermediates. If you run a site, click the padlock, open the certificate details and look at the issuer key, or ask your host. Firefox has not announced a distrust date, according to The Hacker News, so how other browsers respond is the next thing to watch.</p>
+
+        <h2>Sources</h2>
+        <ul>
+          <li><a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/" target="_blank" rel="noopener">Keeping HTTPS connections safe in Chrome (Google)</a></li>
+          <li><a href="https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/" target="_blank" rel="noopener">Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings (BleepingComputer)</a></li>
+          <li><a href="https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html" target="_blank" rel="noopener">Google Chrome to distrust P-256 CA keys in March 2027 (The Hacker News)</a></li>
+        </ul>
+      </div>
+
+      <div class="post-end">
+        <a href="/blog/" class="link-ul">← All posts</a>
+        <a href="https://www.linkedin.com/in/niraj-kushwaha-0223b13a6" target="_blank" rel="noopener" class="link-ul">Follow on LinkedIn ↗</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> Niraj Kushwaha</span>
+    <a href="/">Back to portfolio ↑</a>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    var root = document.documentElement;
+    document.getElementById("themeToggle").addEventListener("click", function () {
+      var t = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", t);
+      try { localStorage.setItem("nk-theme-choice", t); } catch (e) {}
+      var m = document.querySelector('meta[name="theme-color"]');
+      if (m) m.content = t === "dark" ? "#05060d" : "#f5f2e8";
+    });
+  </script>
+</body>
+</html>

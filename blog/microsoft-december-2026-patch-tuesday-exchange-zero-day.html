@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Microsoft fixed 1,329 flaws in December, but an exploited Exchange zero-day is still unpatched | Niraj Kushwaha</title>
+  <meta name="description" content="Microsoft&#x27;s December 2026 Patch Tuesday covers two flaws used in attacks. One, in Exchange Server, has only a mitigation for now." />
+  <link rel="canonical" href="https://nirajkushwaha.com/blog/microsoft-december-2026-patch-tuesday-exchange-zero-day.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Niraj Kushwaha" />
+  <meta property="og:url" content="https://nirajkushwaha.com/blog/microsoft-december-2026-patch-tuesday-exchange-zero-day.html" />
+  <meta property="og:title" content="Microsoft fixed 1,329 flaws in December, but an exploited Exchange zero-day is still unpatched" />
+  <meta property="og:description" content="Microsoft&#x27;s December 2026 Patch Tuesday covers two flaws used in attacks. One, in Exchange Server, has only a mitigation for now." />
+  <meta property="og:image" content="https://nirajkushwaha.com/assets/og-home-light.jpg" />
+  <meta property="article:published_time" content="2026-12-11" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css?v=33" />
+  <link rel="stylesheet" href="/blog/blog.css?v=1" />
+  <meta name="theme-color" content="#f5f2e8" />
+  <script>
+    (function () {
+      var t = "light";
+      try { t = localStorage.getItem("nk-theme-choice") || "light"; } catch (e) {}
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</head>
+<body>
+  <div class="glow" aria-hidden="true"></div>
+
+  <header class="topbar blog-top">
+    <a href="/" class="brand">
+      <span class="mono-badge">NK</span>
+      <span class="brand-name">Niraj Kushwaha</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="/#about">About</a>
+      <a href="/#work">Work</a>
+      <a href="/blog/" class="active">Blog</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch light / dark theme">
+      <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="currentColor"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
+    </button>
+  </header>
+
+  <main class="blog-wrap">
+    <article class="post">
+      <a class="post-back" href="/blog/">← All posts</a>
+      <p class="post-meta">11 Dec 2026 · 2 min read</p>
+      <h1>Microsoft fixed 1,329 flaws in December, but an exploited Exchange zero-day is still unpatched</h1>
+      <p class="byline">By Niraj Kushwaha</p>
+
+      <div class="post-body">
+        <p>Microsoft released its December 2026 Patch Tuesday updates on December 8. SecurityWeek and Qualys both put the total at 1,329 vulnerabilities across Microsoft products. SecurityWeek says 811 are in Windows and 220 in Office, and Qualys rates 108 of them as critical.</p>
+        <p>Two flaws in this round are being exploited in attacks. The first, CVE-2026-139934, is a privilege escalation bug in Azure API Management. SecurityWeek reports it was actually fixed in mid-November, after attackers used it against several organizations, including energy companies in Norway.</p>
+        <p>The second, CVE-2026-145693, is a spoofing flaw in Exchange Server with a CVSS score of 9.3. According to SecurityWeek's summary of Microsoft's advisory, an attacker can send a crafted email, and if the recipient opens it in Outlook Web Access under certain conditions, JavaScript runs in their browser. That could let the attacker read the person's mail or send mail as them. Exchange Online is not affected. Exchange Server Subscription Edition is, and so are Exchange 2016 and 2019, which are out of support.</p>
+
+        <h2>What is and is not confirmed</h2>
+        <p>The sources disagree on whether the Exchange flaw is fixed. Qualys lists it among patched zero-days, while SecurityWeek quotes Microsoft saying no patch is available yet and that an update for Exchange SE will come later. I am going with SecurityWeek, since it quotes Microsoft directly. Microsoft says the 2016 and 2019 versions should be treated as permanently vulnerable. Neither source says who is behind the attacks on either flaw.</p>
+
+        <h2>What I would check</h2>
+        <p>This part is my opinion. If you run Exchange SE on your own servers, the useful step today is confirming the mitigation is in place. Microsoft is reusing the mitigation it published for an earlier Exchange zero-day, CVE-2026-42897, so servers that already have it are covered. SecurityWeek says the Exchange Emergency Mitigation Service can confirm it, and the Exchange On-premises Mitigation Tool can apply it by hand. It also says the mitigation does not protect sessions in Internet Explorer or Edge in IE mode. Anyone still on Exchange 2016 or 2019 has a harder decision, because no fix is coming for those versions.</p>
+
+        <h2>Sources</h2>
+        <ul>
+          <li><a href="https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/" target="_blank" rel="noopener">Microsoft's December patches fix 1,300 flaws but not the Exchange zero-day (SecurityWeek)</a></li>
+          <li><a href="https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/" target="_blank" rel="noopener">Microsoft warns of exploited Exchange zero-day (SecurityWeek)</a></li>
+          <li><a href="https://blog.qualys.com/vulnerabilities-threat-research/2026/12/08/microsoft-patch-tuesday-december-2026-security-update-review" target="_blank" rel="noopener">Microsoft Patch Tuesday, December 2026 security update review (Qualys)</a></li>
+        </ul>
+      </div>
+
+      <div class="post-end">
+        <a href="/blog/" class="link-ul">← All posts</a>
+        <a href="https://www.linkedin.com/in/niraj-kushwaha-0223b13a6" target="_blank" rel="noopener" class="link-ul">Follow on LinkedIn ↗</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> Niraj Kushwaha</span>
+    <a href="/">Back to portfolio ↑</a>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    var root = document.documentElement;
+    document.getElementById("themeToggle").addEventListener("click", function () {
+      var t = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", t);
+      try { localStorage.setItem("nk-theme-choice", t); } catch (e) {}
+      var m = document.querySelector('meta[name="theme-color"]');
+      if (m) m.content = t === "dark" ? "#05060d" : "#f5f2e8";
+    });
+  </script>
+</body>
+</html>

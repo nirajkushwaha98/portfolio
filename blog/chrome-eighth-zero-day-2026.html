@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chrome has now had eight actively exploited zero-days this year. Update your browser | Niraj Kushwaha</title>
+  <meta name="description" content="Google&#x27;s November Chrome update fixed nine flaws, including one already used in attacks. Here is how to check you are patched." />
+  <link rel="canonical" href="https://nirajkushwaha.com/blog/chrome-eighth-zero-day-2026.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Niraj Kushwaha" />
+  <meta property="og:url" content="https://nirajkushwaha.com/blog/chrome-eighth-zero-day-2026.html" />
+  <meta property="og:title" content="Chrome has now had eight actively exploited zero-days this year. Update your browser" />
+  <meta property="og:description" content="Google&#x27;s November Chrome update fixed nine flaws, including one already used in attacks. Here is how to check you are patched." />
+  <meta property="og:image" content="https://nirajkushwaha.com/assets/og-home-light.jpg" />
+  <meta property="article:published_time" content="2026-11-30" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css?v=33" />
+  <link rel="stylesheet" href="/blog/blog.css?v=1" />
+  <meta name="theme-color" content="#f5f2e8" />
+  <script>
+    (function () {
+      var t = "light";
+      try { t = localStorage.getItem("nk-theme-choice") || "light"; } catch (e) {}
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</head>
+<body>
+  <div class="glow" aria-hidden="true"></div>
+
+  <header class="topbar blog-top">
+    <a href="/" class="brand">
+      <span class="mono-badge">NK</span>
+      <span class="brand-name">Niraj Kushwaha</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="/#about">About</a>
+      <a href="/#work">Work</a>
+      <a href="/blog/" class="active">Blog</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch light / dark theme">
+      <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="currentColor"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
+    </button>
+  </header>
+
+  <main class="blog-wrap">
+    <article class="post">
+      <a class="post-back" href="/blog/">← All posts</a>
+      <p class="post-meta">30 Nov 2026 · 2 min read</p>
+      <h1>Chrome has now had eight actively exploited zero-days this year. Update your browser</h1>
+      <p class="byline">By Niraj Kushwaha</p>
+
+      <div class="post-body">
+        <p>Google released a Chrome update in early November 2026 that fixed nine security flaws. One of them is a high-severity bug in Chrome's XML component, and Google says an exploit for it already exists in the wild. An anonymous researcher reported it on November 6.</p>
+        <p>BleepingComputer counts it as the eighth Chrome zero-day exploited in attacks this year. Google has not shared details about those attacks. CISA added the flaw to its Known Exploited Vulnerabilities catalog and gave US federal agencies until November 24 to apply the patch.</p>
+        <p>Sources disagree slightly on the release date, so check Google's Chrome release notes if you need the exact day. Fixed desktop builds start at version 157.0.8103.50.</p>
+
+        <h2>How to check your browser</h2>
+        <p>Open the Chrome menu, go to Help, then About Google Chrome. Chrome checks for updates there and downloads one if you need it. Then relaunch the browser, because the fix only applies after a restart. People often skip that step, and it leaves them unpatched.</p>
+        <p>Other Chromium-based browsers, such as Edge and Brave, usually ship the same fix on their own schedule, so update those too.</p>
+
+        <h2>Sources</h2>
+        <ul>
+          <li><a href="https://bleepingcomputer.com/news/security/google-patches-eighth-chrome-zero-day-exploited-in-attacks-this-year" target="_blank" rel="noopener">Google patches eighth Chrome zero-day exploited in attacks this year (BleepingComputer)</a></li>
+          <li><a href="https://thehackernews.com/2026/11/google-issues-chrome-security-update.html" target="_blank" rel="noopener">Google issues Chrome security update (The Hacker News)</a></li>
+          <li><a href="https://www.esecurityplanet.com/news/news-google-chrome-zero-day-patch/" target="_blank" rel="noopener">Google patches exploited Chrome zero-day (eSecurity Planet)</a></li>
+        </ul>
+      </div>
+
+      <div class="post-end">
+        <a href="/blog/" class="link-ul">← All posts</a>
+        <a href="https://www.linkedin.com/in/niraj-kushwaha-0223b13a6" target="_blank" rel="noopener" class="link-ul">Follow on LinkedIn ↗</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> Niraj Kushwaha</span>
+    <a href="/">Back to portfolio ↑</a>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    var root = document.documentElement;
+    document.getElementById("themeToggle").addEventListener("click", function () {
+      var t = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", t);
+      try { localStorage.setItem("nk-theme-choice", t); } catch (e) {}
+      var m = document.querySelector('meta[name="theme-color"]');
+      if (m) m.content = t === "dark" ? "#05060d" : "#f5f2e8";
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DeepSeek says its new open model was trained on Nvidia and Huawei chips, without saying how much of each | Niraj Kushwaha</title>
+  <meta name="description" content="DeepSeek released V4.1-Flash-1214 as open weights and says Nvidia GPUs and Huawei Ascend 950DT chips trained it, but not how the work was split." />
+  <link rel="canonical" href="https://nirajkushwaha.com/blog/deepseek-v4-1-flash-1214-nvidia-huawei-chips.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Niraj Kushwaha" />
+  <meta property="og:url" content="https://nirajkushwaha.com/blog/deepseek-v4-1-flash-1214-nvidia-huawei-chips.html" />
+  <meta property="og:title" content="DeepSeek says its new open model was trained on Nvidia and Huawei chips, without saying how much of each" />
+  <meta property="og:description" content="DeepSeek released V4.1-Flash-1214 as open weights and says Nvidia GPUs and Huawei Ascend 950DT chips trained it, but not how the work was split." />
+  <meta property="og:image" content="https://nirajkushwaha.com/assets/og-home-light.jpg" />
+  <meta property="article:published_time" content="2026-12-15" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css?v=33" />
+  <link rel="stylesheet" href="/blog/blog.css?v=1" />
+  <meta name="theme-color" content="#f5f2e8" />
+  <script>
+    (function () {
+      var t = "light";
+      try { t = localStorage.getItem("nk-theme-choice") || "light"; } catch (e) {}
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</head>
+<body>
+  <div class="glow" aria-hidden="true"></div>
+
+  <header class="topbar blog-top">
+    <a href="/" class="brand">
+      <span class="mono-badge">NK</span>
+      <span class="brand-name">Niraj Kushwaha</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="/#about">About</a>
+      <a href="/#work">Work</a>
+      <a href="/blog/" class="active">Blog</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch light / dark theme">
+      <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="currentColor"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
+    </button>
+  </header>
+
+  <main class="blog-wrap">
+    <article class="post">
+      <a class="post-back" href="/blog/">← All posts</a>
+      <p class="post-meta">15 Dec 2026 · 2 min read</p>
+      <h1>DeepSeek says its new open model was trained on Nvidia and Huawei chips, without saying how much of each</h1>
+      <p class="byline">By Niraj Kushwaha</p>
+
+      <div class="post-body">
+        <p>On December 14, DeepSeek updated its V4.1 Flash model to a new version called DeepSeek-V4.1-Flash-1214. The company's own release notes say it was jointly trained on Nvidia GPUs and Huawei's Ascend 950DT chips. The weights are on Hugging Face under the MIT license, listed at 763B parameters, and the new model has replaced the old one in DeepSeek's app, website and API. DeepSeek says API usage and pricing stay the same.</p>
+        <p>DeepSeek's changelog lists 61.1 on Terminal-Bench 4.1, up from 39.2 for the October version, plus 83.3 on an offline subset of OSWorld V2.1 and 65.7 on a private Tsinghua set of 65 research-level math problems. The release notes also say the model can run tool calls in parallel to cut waiting time, and that its kernel writing and framework design skills were improved, with an internal benchmark for writing kernels on the Ascend 950DT.</p>
+
+        <h2>What is and is not confirmed</h2>
+        <p>The chip claim comes from DeepSeek itself. It has not said which Nvidia chips it used, how many chips of each kind, or which training stages ran on which hardware. Bloomberg, as cited by other outlets, reported that DeepSeek also did not say how it got the Nvidia chips. All benchmark numbers are self-reported, and I could not find independent tests yet. Results for the kernel benchmark were published only as an image, so I am not quoting them.</p>
+
+        <h2>Why I think it matters</h2>
+        <p>This is my opinion. A Chinese lab saying in public that a domestic chip did part of the training of a large open model is a signal worth watching, given US export rules on Nvidia hardware. Without a split between the two chip types, though, it is hard to say how much work the Ascend chips really did. I would wait for outside benchmarks before trusting the scores.</p>
+
+        <h2>Sources</h2>
+        <ul>
+          <li><a href="https://api-docs.deepseek.com/zh-cn/news/news261214/" target="_blank" rel="noopener">DeepSeek V4.1 Flash update announcement (DeepSeek, Chinese)</a></li>
+          <li><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214" target="_blank" rel="noopener">DeepSeek-V4.1-Flash-1214 model card (Hugging Face)</a></li>
+          <li><a href="https://en.sedaily.com/world/2026/12/15/deepseek-trains-top-model-with-nvidia-and-huawei-chips" target="_blank" rel="noopener">DeepSeek trains top model with Nvidia and Huawei chips (Seoul Economic Daily)</a></li>
+          <li><a href="https://chipdispatch.com/articles/deepseek-trains-new-model-on-nvidia-and-huawei-chips-together" target="_blank" rel="noopener">DeepSeek trains new model on Nvidia and Huawei chips together (Chip Dispatch)</a></li>
+        </ul>
+      </div>
+
+      <div class="post-end">
+        <a href="/blog/" class="link-ul">← All posts</a>
+        <a href="https://www.linkedin.com/in/niraj-kushwaha-0223b13a6" target="_blank" rel="noopener" class="link-ul">Follow on LinkedIn ↗</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> Niraj Kushwaha</span>
+    <a href="/">Back to portfolio ↑</a>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    var root = document.documentElement;
+    document.getElementById("themeToggle").addEventListener("click", function () {
+      var t = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", t);
+      try { localStorage.setItem("nk-theme-choice", t); } catch (e) {}
+      var m = document.querySelector('meta[name="theme-color"]');
+      if (m) m.content = t === "dark" ? "#05060d" : "#f5f2e8";
+    });
+  </script>
+</body>
+</html>

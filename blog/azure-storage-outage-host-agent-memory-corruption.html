@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>A broken Azure host agent took storage down across multiple regions for about 11 hours | Niraj Kushwaha</title>
+  <meta name="description" content="Microsoft says a Host Agent failure with signs of memory corruption hit Azure Storage on December 13, and it has not yet found the change behind it." />
+  <link rel="canonical" href="https://nirajkushwaha.com/blog/azure-storage-outage-host-agent-memory-corruption.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Niraj Kushwaha" />
+  <meta property="og:url" content="https://nirajkushwaha.com/blog/azure-storage-outage-host-agent-memory-corruption.html" />
+  <meta property="og:title" content="A broken Azure host agent took storage down across multiple regions for about 11 hours" />
+  <meta property="og:description" content="Microsoft says a Host Agent failure with signs of memory corruption hit Azure Storage on December 13, and it has not yet found the change behind it." />
+  <meta property="og:image" content="https://nirajkushwaha.com/assets/og-home-light.jpg" />
+  <meta property="article:published_time" content="2026-12-15" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css?v=33" />
+  <link rel="stylesheet" href="/blog/blog.css?v=1" />
+  <meta name="theme-color" content="#f5f2e8" />
+  <script>
+    (function () {
+      var t = "light";
+      try { t = localStorage.getItem("nk-theme-choice") || "light"; } catch (e) {}
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</head>
+<body>
+  <div class="glow" aria-hidden="true"></div>
+
+  <header class="topbar blog-top">
+    <a href="/" class="brand">
+      <span class="mono-badge">NK</span>
+      <span class="brand-name">Niraj Kushwaha</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="/#about">About</a>
+      <a href="/#work">Work</a>
+      <a href="/blog/" class="active">Blog</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch light / dark theme">
+      <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="currentColor"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
+    </button>
+  </header>
+
+  <main class="blog-wrap">
+    <article class="post">
+      <a class="post-back" href="/blog/">← All posts</a>
+      <p class="post-meta">15 Dec 2026 · 2 min read</p>
+      <h1>A broken Azure host agent took storage down across multiple regions for about 11 hours</h1>
+      <p class="byline">By Niraj Kushwaha</p>
+
+      <div class="post-body">
+        <p>On December 13, a large Azure Storage incident hit customers in several regions. Microsoft's status history lists it under tracking ID YG6T-SK8 and says impact ran from about 17:20 UTC on December 13 to 04:30 UTC on December 14. Microsoft describes the affected part as a subset of Azure Storage infrastructure across multiple regions, and says services that depend on it, including virtual machines and database services, were also affected. The incident is now marked as mitigated.</p>
+        <p>In its preliminary write-up, Microsoft says the Host Agent (RDAgent) on storage servers was unexpectedly terminating or failing to start, and later findings showed signs of memory corruption inside that agent. It also says that early in the investigation it found no evidence that a cybersecurity event caused the incident.</p>
+
+        <h2>What is and is not confirmed</h2>
+        <p>Microsoft has not said which change caused the memory corruption. Its status page says that part of the investigation is still going on, and promises a preliminary review within 72 hours of full mitigation and a final one after that. Microsoft gives no count of regions or services. PaidFreeDroid reports at least 37 regions, says Microsoft Copilot was reportedly down for some users, and cites news reports of 268 IndiGo flight cancellations, with IndiGo issuing a travel advisory about online and reservation problems. I could not check those numbers against a primary source, and that article's start time (18:00 UTC) does not match Microsoft's 17:20 UTC.</p>
+
+        <h2>What I will watch</h2>
+        <p>This is my opinion. One host agent failing in many regions at once makes me think of something shipped widely, like an update or config change, but that is only a guess until Microsoft's review comes out. If you run things on Azure, this is a good week to check whether your app can survive losing storage in one region, and to read the review when it is posted.</p>
+
+        <h2>Sources</h2>
+        <ul>
+          <li><a href="https://azure.status.microsoft/en-us/status/history/" target="_blank" rel="noopener">Azure status history, tracking ID YG6T-SK8 (Microsoft)</a></li>
+          <li><a href="https://paidfreedroid.com/2026/12/microsoft-azure-storage-outage-host-agent-memory-corruption-copilot-indigo.html" target="_blank" rel="noopener">Microsoft Azure storage outage, host agent memory corruption (PaidFreeDroid)</a></li>
+        </ul>
+      </div>
+
+      <div class="post-end">
+        <a href="/blog/" class="link-ul">← All posts</a>
+        <a href="https://www.linkedin.com/in/niraj-kushwaha-0223b13a6" target="_blank" rel="noopener" class="link-ul">Follow on LinkedIn ↗</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> Niraj Kushwaha</span>
+    <a href="/">Back to portfolio ↑</a>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    var root = document.documentElement;
+    document.getElementById("themeToggle").addEventListener("click", function () {
+      var t = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", t);
+      try { localStorage.setItem("nk-theme-choice", t); } catch (e) {}
+      var m = document.querySelector('meta[name="theme-color"]');
+      if (m) m.content = t === "dark" ? "#05060d" : "#f5f2e8";
+    });
+  </script>
+</body>
+</html>

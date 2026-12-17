@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Blog | Niraj Kushwaha</title>
+  <meta name="description" content="Notes from building VoiceMods, TypeMind, FileX and other AI products, by Niraj Kushwaha." />
+  <link rel="canonical" href="https://nirajkushwaha.com/blog/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Niraj Kushwaha" />
+  <meta property="og:url" content="https://nirajkushwaha.com/blog/" />
+  <meta property="og:title" content="Blog | Niraj Kushwaha" />
+  <meta property="og:description" content="Notes from building VoiceMods, TypeMind, FileX and other AI products." />
+  <meta property="og:image" content="https://nirajkushwaha.com/assets/og-home-light.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css?v=33" />
+  <link rel="stylesheet" href="/blog/blog.css?v=1" />
+  <meta name="theme-color" content="#f5f2e8" />
+  <script>
+    (function () {
+      var t = "light";
+      try { t = localStorage.getItem("nk-theme-choice") || "light"; } catch (e) {}
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</head>
+<body>
+  <div class="glow" aria-hidden="true"></div>
+
+  <header class="topbar blog-top">
+    <a href="/" class="brand">
+      <span class="mono-badge">NK</span>
+      <span class="brand-name">Niraj Kushwaha</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="/#about">About</a>
+      <a href="/#work">Work</a>
+      <a href="/blog/" class="active">Blog</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch light / dark theme">
+      <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="currentColor"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
+    </button>
+  </header>
+
+  <main class="blog-wrap">
+    <div class="blog-head">
+      <p class="sec-num">BLOG <span>Notes</span></p>
+      <h1 class="display">What I'm <em>building.</em></h1>
+      <p class="muted">Short write-ups from building VoiceMods, TypeMind, FileX and other products: what worked, what broke, and what I changed.</p>
+    </div>
+
+    <!-- POST LIST: add a new <a class="post-card"> block at the top for each new post -->
+    <div class="post-list">
+      <a class="post-card" href="/blog/vite-dev-server-flaw-ai-coding-credentials.html">
+        <p class="post-meta">17 Dec 2026 · 2 min read</p>
+        <h2>Attackers are using a Vite bug to steal Claude Code and Codex logins from exposed dev servers</h2>
+        <p>A patched Vite flaw is being used to steal AI coding tool tokens from dev servers exposed with --host, and CISA has added it to its exploited list.</p>
+        <div class="tags"><span>Tech news</span><span>Security</span><span>AI</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/nvidia-pauses-china-ai-chip-shipments.html">
+        <p class="post-meta">17 Dec 2026 · 2 min read</p>
+        <h2>Nvidia has reportedly paused AI chip sales to China, and nobody has said why</h2>
+        <p>Reuters sources say Nvidia stopped shipping several export-compliant AI chips to China, but Nvidia has not commented and the reason and length of the pause are unknown.</p>
+        <div class="tags"><span>Tech news</span><span>Chips</span><span>Nvidia</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/ai-firms-disrupt-russian-military-recruitment-network.html">
+        <p class="post-meta">16 Dec 2026 · 2 min read</p>
+        <h2>Anthropic, OpenAI and Meta say a fake job network was recruiting people for Russia's military</h2>
+        <p>Anthropic says the operators used Claude to build their CRM and tracking app, but who funds the network and whether recruits were ever paid is still unconfirmed.</p>
+        <div class="tags"><span>Tech news</span><span>Security</span><span>AI</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/openai-skydive-voice-computer-use-chatgpt-mac.html">
+        <p class="post-meta">16 Dec 2026 · 2 min read</p>
+        <h2>OpenAI's Skydive lets ChatGPT run your Mac by voice, and the speed numbers are OpenAI's own</h2>
+        <p>OpenAI's new Skydive mode watches a live video of your Mac screen and takes voice commands, but its speed claims are untested outside OpenAI and Windows has no date.</p>
+        <div class="tags"><span>Tech news</span><span>AI</span><span>OpenAI</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/azure-storage-outage-host-agent-memory-corruption.html">
+        <p class="post-meta">15 Dec 2026 · 2 min read</p>
+        <h2>A broken Azure host agent took storage down across multiple regions for about 11 hours</h2>
+        <p>Microsoft says a failing Host Agent with signs of memory corruption broke part of Azure Storage on December 13, and the exact cause is still under investigation.</p>
+        <div class="tags"><span>Tech news</span><span>Cloud</span><span>Microsoft</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/deepseek-v4-1-flash-1214-nvidia-huawei-chips.html">
+        <p class="post-meta">15 Dec 2026 · 2 min read</p>
+        <h2>DeepSeek says its new open model was trained on Nvidia and Huawei chips, without saying how much of each</h2>
+        <p>DeepSeek's new open-weight V4.1 Flash update was jointly trained on Nvidia GPUs and Huawei Ascend 950DT chips, the company says, but it has not shared the split or which Nvidia chips.</p>
+        <div class="tags"><span>Tech news</span><span>AI</span><span>Chips</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/ai-hacking-wave-nasa-us-agencies-iis.html">
+        <p class="post-meta">14 Dec 2026 · 2 min read</p>
+        <h2>Hackers reportedly used AI to hit NASA and about 80 US agencies through an IIS flaw</h2>
+        <p>Reuters says data exposed by two hackers lists about 80 US government victims, but most have not confirmed it and the AI role is not independently verified.</p>
+        <div class="tags"><span>Tech news</span><span>Security</span><span>AI</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/microsoft-emergency-iis-patch-cve-2026-105519.html">
+        <p class="post-meta">14 Dec 2026 · 2 min read</p>
+        <h2>Microsoft rushed out an emergency IIS patch for an exploited flaw, two days after Patch Tuesday</h2>
+        <p>Microsoft says CVE-2026-105519 in IIS is under active attack, and fixing it fully also takes the separate NemesIIS .NET update and a server restart.</p>
+        <div class="tags"><span>Tech news</span><span>Security</span><span>Microsoft</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/character-ai-bankruptcy-sale-minors-data.html">
+        <p class="post-meta">13 Dec 2026 · 2 min read</p>
+        <h2>Character.AI may hold data on 100 million minors, and its bankruptcy sale is up for a hearing</h2>
+        <p>A bankruptcy privacy ombudsman estimates well over 100 million Character.AI accounts may belong to minors and wants age checks and opt-in consent before the sale.</p>
+        <div class="tags"><span>Tech news</span><span>AI</span><span>Privacy</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/microsoft-ai-safety-law-halt-frontier-models.html">
+        <p class="post-meta">12 Dec 2026 · 2 min read</p>
+        <h2>Microsoft wants the US government to be able to halt risky AI releases, and there is no bill yet</h2>
+        <p>Brad Smith asked Congress for an AI safety law by mid-2027 with pre-release testing of frontier models, but it is only a proposal so far.</p>
+        <div class="tags"><span>Tech news</span><span>AI</span><span>Policy</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/microsoft-december-2026-patch-tuesday-exchange-zero-day.html">
+        <p class="post-meta">11 Dec 2026 · 2 min read</p>
+        <h2>Microsoft fixed 1,329 flaws in December, but an exploited Exchange zero-day is still unpatched</h2>
+        <p>Two flaws in this Patch Tuesday are being used in attacks, and the Exchange Server one only has a mitigation until Microsoft ships a fix.</p>
+        <div class="tags"><span>Tech news</span><span>Security</span><span>Microsoft</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/nyt-sues-spacexsi-grok-copyright.html">
+        <p class="post-meta">11 Dec 2026 · 2 min read</p>
+        <h2>The New York Times sued SpaceX&#x27;s AI unit over Grok, and the claims are still unproven</h2>
+        <p>The Times says Grok was trained on millions of its articles and wants billions in damages, but these are allegations and SpaceXSI has not responded yet.</p>
+        <div class="tags"><span>Tech news</span><span>AI</span><span>Copyright</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/chatgpt-violence-warnings-24-hour-account-pauses.html">
+        <p class="post-meta">10 Dec 2026 · 2 min read</p>
+        <h2>ChatGPT can now warn, end chats and pause accounts for 24 hours over violence concerns</h2>
+        <p>OpenAI says ChatGPT will step in earlier when someone seems fixated on violence, but the results it shared are its own and no appeal process is described.</p>
+        <div class="tags"><span>Tech news</span><span>AI</span><span>AI safety</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/rivian-d2-driverless-uber-robotaxi-2028.html">
+        <p class="post-meta">10 Dec 2026 · 2 min read</p>
+        <h2>Rivian showed D2, its driverless Uber car for 2028, and several details are still missing</h2>
+        <p>Rivian says D2 is built on R2 for Uber's network in 2028, but its sensors, steering wheel and fleet size are not confirmed in what I read.</p>
+        <div class="tags"><span>Tech news</span><span>Autonomous vehicles</span><span>EVs</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/openai-microsoft-nvidia-notion-interoperable-context.html">
+        <p class="post-meta">9 Dec 2026 · 2 min read</p>
+        <h2>OpenAI, Microsoft, Nvidia and Notion want AI agent context to work across tools, with no timeline yet</h2>
+        <p>The four companies want instructions, skills and knowledge to move between AI agents, but they have not shared a spec, a schedule or how the group will be run.</p>
+        <div class="tags"><span>Tech news</span><span>AI</span><span>AI agents</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/eu-aws-azure-dma-cloud-gatekeepers.html">
+        <p class="post-meta">9 Dec 2026 · 2 min read</p>
+        <h2>The EU named AWS and Azure its first cloud gatekeepers, and Amazon says it will appeal</h2>
+        <p>The European Commission gave Amazon and Microsoft six months to bring AWS and Azure in line with the Digital Markets Act, without naming the exact obligations yet.</p>
+        <div class="tags"><span>Tech news</span><span>Cloud</span><span>EU</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/india-whatsapp-sim-binding-december-31-deadline.html">
+        <p class="post-meta">8 Dec 2026 · 2 min read</p>
+        <h2>India told WhatsApp to comply with SIM binding by December 31, and it is pushing back</h2>
+        <p>The rule makes messaging apps stop working without the registered SIM. WhatsApp offered a narrower rollout and the government said no.</p>
+        <div class="tags"><span>Tech news</span><span>India</span><span>WhatsApp</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/nvidia-cerebras-split-ai-inference.html">
+        <p class="post-meta">7 Dec 2026 · 2 min read</p>
+        <h2>Nvidia and Cerebras will split AI inference across GPUs and wafer-scale chips</h2>
+        <p>Nvidia GPUs will read the prompt and Cerebras chips will generate the answer, but no benchmarks, customers or deal terms were published.</p>
+        <div class="tags"><span>Tech news</span><span>AI</span><span>Nvidia</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/youtube-fully-ai-music-subscription-payouts.html">
+        <p class="post-meta">6 Dec 2026 · 2 min read</p>
+        <h2>YouTube will stop paying subscription royalties on fully AI-made songs</h2>
+        <p>YouTube is cutting fully AI tracks out of subscription payouts and starting a singing voice detection tool, but it has not said how ad revenue is handled.</p>
+        <div class="tags"><span>Tech news</span><span>AI</span><span>YouTube</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/nvidia-late-10-q-material-weaknesses.html">
+        <p class="post-meta">5 Dec 2026 · 2 min read</p>
+        <h2>Nvidia filed its quarterly report late and says its financial controls have material weaknesses</h2>
+        <p>Nvidia missed its 10-Q deadline while its board investigates CEO Jensen Huang, and it says investors should no longer rely on its earlier control conclusions.</p>
+        <div class="tags"><span>Tech news</span><span>Nvidia</span><span>Big tech</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/chrome-distrust-p256-ca-keys-march-2027.html">
+        <p class="post-meta">5 Dec 2026 · 2 min read</p>
+        <h2>Chrome will stop trusting P-256 certificate authorities in March 2027, and Google has not fully said why</h2>
+        <p>Sites whose certificates chain to an ECDSA P-256 CA need new ones before March 15, 2027, and Google has not linked the move to this week's NSA warning.</p>
+        <div class="tags"><span>Tech news</span><span>Security</span><span>Chrome</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/eu-meta-scam-ads-dsa-preliminary-findings.html">
+        <p class="post-meta">4 Dec 2026 · 2 min read</p>
+        <h2>The EU says Meta broke the DSA by not stopping scam ads, and the ruling is not final yet</h2>
+        <p>The European Commission preliminarily found that Meta did too little about scam ads on Facebook and Instagram. Meta rejects it and no fine has been set.</p>
+        <div class="tags"><span>Tech news</span><span>Meta</span><span>Regulation</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/nsa-big-tech-post-quantum-migration-push.html">
+        <p class="post-meta">4 Dec 2026 · 2 min read</p>
+        <h2>The NSA and eight tech giants want post-quantum encryption now, without saying exactly why</h2>
+        <p>The NSA urged a faster move to post-quantum cryptography, eight big tech firms backed it, and Cloudflare pulled its deadline in to 2027.</p>
+        <div class="tags"><span>Tech news</span><span>Security</span><span>Encryption</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/amazon-ergo-open-weight-model.html">
+        <p class="post-meta">2 Dec 2026 · 2 min read</p>
+        <h2>Amazon released Ergo, an open-weight coding model, and some key details are missing</h2>
+        <p>AWS launched an open-weight model for coding and agents at re:Invent, but the license, size and benchmark scores are still unclear.</p>
+        <div class="tags"><span>Tech news</span><span>AI</span><span>Cloud</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/anthropic-ai-post-quantum-lattice-cryptography.html">
+        <p class="post-meta">2 Dec 2026 · 2 min read</p>
+        <h2>Anthropic says unreleased Claude models found a theoretical attack on post-quantum encryption</h2>
+        <p>A new quantum algorithm targets the math behind ML-KEM and ML-DSA, but reviewers call it galactic in cost and say keep migrating.</p>
+        <div class="tags"><span>Tech news</span><span>Security</span><span>AI</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/apple-siri-ai-news-publisher-deals.html">
+        <p class="post-meta">2 Dec 2026 · 2 min read</p>
+        <h2>Apple signed 21 news publishers to feed Siri AI answers, but the terms are secret</h2>
+        <p>AP, the BBC, CNN and others will appear in Siri AI answers with links back, and nobody has said what the deals pay.</p>
+        <div class="tags"><span>Tech news</span><span>Apple</span><span>AI</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/ai-attacks-incident-response-firms-near-capacity.html">
+        <p class="post-meta">1 Dec 2026 · 3 min read</p>
+        <h2>Incident response firms say they are almost full as AI-driven attacks grow</h2>
+        <p>A Kroll executive says the best incident response firms are almost full on capacity. Reuters reports flaw counts tripled in a year.</p>
+        <div class="tags"><span>Tech news</span><span>Security</span><span>AI</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/nvidia-ceo-jensen-huang-resigns.html">
+        <p class="post-meta">30 Nov 2026 · 3 min read</p>
+        <h2>Nvidia&#x27;s CEO resigned and the company has no permanent successor yet</h2>
+        <p>Jensen Huang resigned on November 12. CFO Colette Kress is interim CEO, and the board has started a search.</p>
+        <div class="tags"><span>Tech news</span><span>Nvidia</span><span>AI chips</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/ai-deepfake-ceo-lawyer-fraud-129-million.html">
+        <p class="post-meta">30 Nov 2026 · 3 min read</p>
+        <h2>Three people are charged with using AI to pose as CEOs and lawyers and take $129 million</h2>
+        <p>Prosecutors in Manhattan say three foreign nationals used cloned voices and images to pose as executives and lawyers.</p>
+        <div class="tags"><span>Tech news</span><span>AI</span><span>Security</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/chrome-eighth-zero-day-2026.html">
+        <p class="post-meta">30 Nov 2026 · 2 min read</p>
+        <h2>Chrome has now had eight actively exploited zero-days this year. Update your browser</h2>
+        <p>Google&#x27;s November update fixed a flaw already used in attacks. BleepingComputer counts it as the eighth this year.</p>
+        <div class="tags"><span>Tech news</span><span>Security</span><span>Chrome</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/tsmc-3d-dram-ai-memory-shortage.html">
+        <p class="post-meta">30 Nov 2026 · 3 min read</p>
+        <h2>TSMC is reportedly looking at 3D DRAM as AI soaks up the world&#x27;s memory supply</h2>
+        <p>A report says TSMC is drafting 3D DRAM plans at Nvidia&#x27;s request. The plans are early and TSMC&#x27;s response is mixed.</p>
+        <div class="tags"><span>Tech news</span><span>Chips</span><span>Memory</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/anthropic-ap-licensing-deal.html">
+        <p class="post-meta">30 Nov 2026 · 2 min read</p>
+        <h2>Anthropic reportedly pays a news publisher for the first time, licensing AP election data</h2>
+        <p>Adweek reported a licensing deal between Anthropic and the Associated Press. Neither company has confirmed it.</p>
+        <div class="tags"><span>Tech news</span><span>AI</span><span>Media</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/choosing-ai-models-when-new-ones-ship-weekly.html">
+        <p class="post-meta">30 Nov 2026 · 3 min read</p>
+        <h2>How I pick an AI model when a new one seems to ship every week</h2>
+        <p>Trackers disagree on how many models shipped in November. Here is the short process I use to choose one.</p>
+        <div class="tags"><span>AI</span><span>Developer notes</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/applypilot-ai-job-application-assistant.html">
+        <p class="post-meta">28 Nov 2026 · 3 min read</p>
+        <h2>I built ApplyPilot AI, a job application assistant for India</h2>
+        <p>It pulls jobs from 10+ sources, scores them against my resume, tailors it truthfully and fills forms, but never submits anything without my approval.</p>
+        <div class="tags"><span>ApplyPilot AI</span><span>Next.js</span><span>FastAPI</span></div>
+        <span class="more">Read post →</span>
+      </a>
+      <a class="post-card" href="/blog/typemind-ai-autocomplete-for-mac.html">
+        <p class="post-meta">22 Nov 2026 · 2 min read</p>
+        <h2>I built TypeMind, AI autocomplete for Mac</h2>
+        <p>As you type in Mail, Slack, Notes or your browser, it suggests the next few words in grey after your cursor. The model runs on your Mac, so what you write is not sent to a server.</p>
+        <div class="tags"><span>TypeMind</span><span>macOS</span><span>On-device AI</span></div>
+        <span class="more">Read post →</span>
+      </a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> Niraj Kushwaha</span>
+    <a href="/">Back to portfolio ↑</a>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    var root = document.documentElement;
+    document.getElementById("themeToggle").addEventListener("click", function () {
+      var t = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", t);
+      try { localStorage.setItem("nk-theme-choice", t); } catch (e) {}
+      var m = document.querySelector('meta[name="theme-color"]');
+      if (m) m.content = t === "dark" ? "#05060d" : "#f5f2e8";
+    });
+  </script>
+</body>
+</html>
