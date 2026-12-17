@@ -279,19 +279,21 @@ const STATS = [
   ["📦", 23, "", "Public GitHub repositories"],
   ["🚀", 3, "", "Products launched — FileX, VoiceMods & TypeMind"],
   ["🎓", 13, "", "Certifications — Oracle, AWS, ISRO, Coursera"],
-  ["🤝", 3114, "", "LinkedIn connections, 3,100+ followers"],
+  ["🤝", 3114, "", "LinkedIn connections, 3,700+ followers"],
 ];
 
 // LinkedIn posts — on LinkedIn click "…" on a post → "Copy link to post", paste below.
 // The section stays hidden until at least one post is added.
 // { date: "Oct 2026", title: "Short headline", text: "First line or two of the post", url: "https://www.linkedin.com/posts/...", tag: "Project" }
 const POSTS = [
+  { date: "Dec 2, 2026", tag: "AI news", title: "India's Chariot-1 and Indian-language TTS", text: "Chariot-1 includes a text-to-speech model for English and 10 Indian languages. As the founder of VoiceMods, I looked at the problem it says it fixes: pronunciation of numbers, names and mixed Hindi-English text.", url: LI + "7533835467549741056/" },
+  { date: "Nov 28, 2026", tag: "Project", title: "I built ApplyPilot AI for my job search", text: "It pulls jobs from 10+ sources, scores each one against my resume and tailors the resume per job. It never submits or emails anything without my approval. Next.js · FastAPI · PostgreSQL · Playwright.", url: LI + "7532444370537701377/" },
   { date: "Nov 20, 2026", tag: "Launch", title: "I built TypeMind, AI autocomplete for Mac", text: "It suggests the next few words in Mail, Slack, Notes or your browser, and you press Tab to keep them. The model runs on your Mac and works offline. Free plan: 50 suggested words a day, no card.", url: LI + "7529482394270322689/" },
   { date: "Nov 19, 2026", tag: "Milestone", title: "VoiceMods crossed 91 sign-ups this week", text: "90 of the 91 people joined in the last 7 days, and the biggest day brought 49 sign-ups. People have generated 1,70,325 characters of Hindi audio so far.", url: LI + "7529057086970937344/" },
   { date: "Nov 17, 2026", tag: "Launch", title: "I launched VoiceMods, a Hindi voiceover tool", text: "Paste a script, pick one of 13 Indian voices across 10 languages and download WAV, MP3 or OGG. The free plan gives 10,000 characters with no card. Next.js · Supabase · Gnani AI.", url: LI + "7528165880338206720/" },
-  { date: "Nov 7, 2026", tag: "Launch", title: "Introducing LifeOS AI — your everyday life, smarter", text: "An offline-first Android super-app for tasks, reminders, expenses, notes and documents, with an AI assistant and a hands-free Hindi/English voice mode. Kotlin · Jetpack Compose · Firebase · Gemini.", url: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7524803680622051328/" },
-  { date: "Oct 29, 2026", tag: "Launch", title: "Introducing FileX — from idea to reality", text: "A desktop file conversion app for macOS and Windows: format conversion, batch conversion and offline, privacy-focused processing. Built and launched it myself.", url: LI + "7521629144384954368/" },
-  { date: "Oct 28, 2026", tag: "Coming soon", title: "FramShot — a sneak peek", text: "Previewing FramShot, a product I'm building to make screen recording more convenient and engaging. Asking the community which features matter most before launch.", url: LI + "7521224831930126336/" },
+  { date: "Nov 7, 2026", tag: "Launch", title: "I built LifeOS AI, an Android app you can talk to", text: "An offline-first Android super-app for tasks, reminders, expenses, notes and documents, with an AI assistant and a hands-free Hindi/English voice mode. Kotlin · Jetpack Compose · Firebase · Gemini.", url: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7524803680622051328/" },
+  { date: "Oct 29, 2026", tag: "Launch", title: "I built FileX, a file converter for Mac and Windows", text: "A desktop file conversion app for macOS and Windows: format conversion, batch conversion and offline, privacy-focused processing. Built and launched it myself.", url: LI + "7521629144384954368/" },
+  { date: "Oct 28, 2026", tag: "Coming soon", title: "I'm working on FramShot, a screen recording tool", text: "Previewing FramShot, a product I'm building to make screen recording more convenient and engaging. Asking the community which features matter most before launch.", url: LI + "7521224831930126336/" },
   { date: "Sep 6, 2026", tag: "Project", title: "Built a Placement Preparation Portal", text: "One platform for company-specific aptitude tests, DSA practice, ATS resume analysis, AI mock interviews and a Placement Readiness Index. React · Django REST · PostgreSQL · NLP.", url: LI + "7502433886958964736/" },
   { date: "Aug 18, 2026", tag: "Certification", title: "AWS Academy Graduate — Cloud Foundations", text: "Earned the verified AWS Academy Cloud Foundations training badge from Amazon Web Services Training and Certification.", url: LI + "7495488377937620992/" },
   { date: "Aug 7, 2026", tag: "Project", title: "Food Express — online food ordering app", text: "A responsive food ordering web app with restaurant & menu browsing, search and category filters, and add-to-cart. Built with HTML5, CSS3, JavaScript and Bootstrap.", url: LI + "7491546422878621696/" },
